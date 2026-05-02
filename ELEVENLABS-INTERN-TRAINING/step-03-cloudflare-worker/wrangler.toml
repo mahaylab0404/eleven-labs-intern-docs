@@ -1,0 +1,18 @@
+name = "abc-insurance-agent"
+main = "abc-insurance-worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+ENVIRONMENT = "production"
+
+# Secrets are NEVER stored here.
+# Set them via the CLI before deploying:
+#
+#   wrangler secret put TWILIO_ACCOUNT_SID
+#   wrangler secret put TWILIO_AUTH_TOKEN
+#   wrangler secret put TWILIO_VERIFY_SERVICE_SID
+#   wrangler secret put SENDGRID_API_KEY
+#   wrangler secret put AGENCYBLOC_API_KEY
+#   wrangler secret put HMAC_SECRET
+#
+# Access them in the Worker as env.TWILIO_ACCOUNT_SID etc.
